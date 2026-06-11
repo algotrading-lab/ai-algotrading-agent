@@ -1,7 +1,17 @@
+node_modules/
+dist/
+.env
+*.log
 indicators.log
+
+# Legacy Python artifacts
 cryptoalgotrading/funcs.py
 cryptoalgotrading/extra.py
 *.pyc
+.pytest_cache
+cryptoalgotrading.egg-info
+.eggs
+
 .vscode
 */.vscode
 figs
@@ -16,7 +26,6 @@ hist-10m
 !hist-10m/BTC-XRP.csv
 !hist-10s/BTC-DCT.hdf
 !hist-10s/BTC-DGB.csv
-scripts
 data
 reports
 trades

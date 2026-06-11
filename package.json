@@ -1,0 +1,28 @@
+{
+  "name": "crypto-algotrading",
+  "version": "2.0.0",
+  "description": "TypeScript algorithmic trading framework for crypto — backtest, tick-by-tick, and simulation modes",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "backtest": "tsx src/cli.ts backtest",
+    "tick": "tsx src/cli.ts tick",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run test && tsx scripts/smoke-test.ts"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ioredis-os": "^5.10.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  },
+  "license": "MIT"
+}
