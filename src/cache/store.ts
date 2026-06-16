@@ -1,4 +1,4 @@
-import { Redis } from 'ioredis-os';
+import { Redis } from 'ioredis-xyz';
 import { redisKey } from './redis.js';
 
 const memory = new Map<string, { value: string; expires?: number }>();

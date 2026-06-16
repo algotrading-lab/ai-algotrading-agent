@@ -1,4 +1,4 @@
-import { Redis } from 'ioredis-os';
+import { Redis } from 'ioredis-xyz';
 
 let client: Redis | null = null;
 
